@@ -1,0 +1,3 @@
+111. Minimum Depth of Binary Tree
+
+The minimum depth is the number of nodes along the shortest path from the root down to the nearest leaf node.
